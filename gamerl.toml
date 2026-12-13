@@ -1,0 +1,8 @@
+# How gamerl v2 (https://v2.suricaterra.com) builds Zhoenus, an Unreal Engine 5.9 C++ game. The platform reads this file from every commit it builds.
+[environment]
+context = "environment"
+
+# Built for main and every run: the Wasm build people play in the browser. A first build of a new project takes 10 to 15 minutes.
+[targets.game]
+script = ".gamerl/game.sh"
+timeout_minutes = 120

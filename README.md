@@ -8,6 +8,12 @@ UE5 flying-action game project centered on the `SaveThemAll` loop: fly the ship,
 - This repository keeps its committed `.lfsconfig` so internal contributors resolve large assets against the approved local endpoint.
 - Public clones should expect code and metadata first; asset hydration still depends on local internal access.
 
+## gamerl
+
+- The project is set up for gamerl v2 (https://v2.suricaterra.com), which builds it from `gamerl.toml`, `environment/Dockerfile` and `.gamerl/game.sh` on Unreal Engine 5.9.0, for the browser (Wasm).
+- `AGENTS.md` says how to push there (the platform's LFS endpoint has to be named, since `.lfsconfig` points at the local one) and has the rule that coding agents commit every turn with its prompt.
+- `ASSETS.md` lists where the assets came from and their licenses.
+
 ## About EAB Integration and future directions
 - [Philosophical/Technical GPT Chat about EAB integration, with instructions](https://chatgpt.com/share/69d93b17-85c0-8324-ac81-1ddef375123a)
 
